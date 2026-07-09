@@ -1,0 +1,39 @@
+{
+  "name": "novacart-backend",
+  "version": "0.1.0",
+  "description": "NovaCart e-commerce backend API",
+  "main": "api/index.js",
+  "scripts": {
+    "dev": "nodemon api/index.js",
+    "start": "node api/index.js",
+    "production": "NODE_ENV=production nodemon api/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "data:import": "node script/seed.js",
+    "product": "node script/product.js"
+  },
+  "author": "NovaCart",
+  "license": "ISC",
+  "dependencies": {
+    "@paypal/checkout-server-sdk": "^1.0.3",
+    "axios": "^1.7.9",
+    "bcryptjs": "^2.4.3",
+    "cloudinary": "^1.41.3",
+    "cors": "^2.8.5",
+    "dayjs": "^1.11.13",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.0.0",
+    "js-cookie": "^3.0.5",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.9.0",
+    "mongoose-sequence": "^6.0.1",
+    "nodemailer": "^6.9.16",
+    "socket.io": "^4.8.1",
+    "stripe": "^17.6.0",
+    "uuid": "^11.0.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}
